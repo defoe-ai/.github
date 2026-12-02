@@ -9,4 +9,8 @@ Please report suspected security vulnerabilities privately to **[security@defoe.
 - **Canonical disclosure metadata:** https://defoe.ai/.well-known/security.txt
 - **Security architecture & governance:** https://defoe.ai/security/
 
-We acknowledge reports promptly and coordinate responsible disclosure in good faith.
+We target acknowledgement within **2 business days** and coordinate responsible disclosure in good faith.
+
+## No Privileged Material via Email
+
+Please do **not** send privileged client bundles, matter files, or live confidential data over plain email. Regulated enterprise evaluation uses customer-hosted infrastructure and synthetic data only prior to incorporation and an executed Article 28 DPA.
