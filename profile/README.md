@@ -10,10 +10,10 @@
 
 <br />
 
-[Defoe](https://defoe.ai) builds calm, verbatim memory infrastructure for individuals and regulated teams — connecting cleanly to the AI assistants you already use without surrendering ownership or confidentiality.
+[Defoe](https://defoe.ai) builds verbatim personal and institutional AI memory infrastructure — connecting cleanly to the AI assistants you already use without surrendering ownership or confidentiality.
 
-- **Defoe Personal** — Private personal knowledge graph served over Model Context Protocol (MCP) to Claude, ChatGPT, Codex, and Gemini, with dated provenance and instant pause, forget, and undo.
-- **Defoe Enterprise** — Scoped institutional memory for UK SRA-regulated law firms and high-trust teams, with hard ethical walls, formal non-interference guarantees, and full audit trails.
+- **Defoe Personal *(invitation pilot)*** — Private hosted memory connected to Claude and ChatGPT over a remote Model Context Protocol (MCP) connector, alongside a private Android testing app, with dated provenance and explicit save, pause, export, and undo controls.
+- **Defoe Enterprise *(pre-GA · synthetic-data pilots)*** — Customer-hosted institutional memory designed for UK SRA-regulated law firms and high-trust teams, with deterministic ethical-wall models machine-checked in Lean 4 (`0 sorry`, core Lean only) and verbatim primary-source provenance.
 
 Named for Daniel Defoe (1660–1731), City of London chronicler and pioneer of firsthand English record-keeping.
 
@@ -22,4 +22,4 @@ Named for Daniel Defoe (1660–1731), City of London chronicler and pioneer of f
 - **Website:** [defoe.ai](https://defoe.ai)
 - **Security & Governance:** [defoe.ai/security](https://defoe.ai/security/) · [`security.txt`](https://defoe.ai/.well-known/security.txt)
 - **Privacy:** [defoe.ai/privacy](https://defoe.ai/privacy/)
-- **Contact:** [hello@defoe.ai](mailto:hello@defoe.ai)
+- **Contact:** [hello@defoe.ai](mailto:hello@defoe.ai) · **Security:** [security@defoe.ai](mailto:security@defoe.ai)
