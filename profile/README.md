@@ -12,14 +12,15 @@
 
 [Defoe](https://defoe.ai) builds verbatim personal and institutional AI memory infrastructure — connecting cleanly to the AI assistants you already use without surrendering ownership or confidentiality.
 
-- **Defoe Personal *(invitation pilot)*** — Private hosted memory connected to Claude and ChatGPT over a remote Model Context Protocol (MCP) connector, alongside a private Android testing app, with dated provenance and explicit save, pause, export, and undo controls.
-- **Defoe Enterprise *(pre-GA · synthetic-data pilots)*** — Customer-hosted institutional memory designed for UK SRA-regulated law firms and high-trust teams, with deterministic ethical-wall models machine-checked in Lean 4 (`0 sorry`, core Lean only) and verbatim primary-source provenance.
+- **Defoe Personal *(invitation pilot)*** — Private hosted memory connected to Claude, ChatGPT, and coding tools (Claude Code, Cursor / Grok Build, Codex) over a remote Model Context Protocol (MCP) connector, alongside invitation-only Android testing, with dated provenance and explicit save, pause, export, and undo controls.
+- **Defoe for Teams *(pre-GA · sample-data pilots)*** — Customer-hosted team memory for high-trust organisations, consultancies, research groups, and regulated firms (including UK law firms), with deterministic scope separation models machine-checked in Lean 4 (`0 sorry`, core Lean only) and verbatim primary-source provenance.
 
 Named for Daniel Defoe (1660–1731), City of London chronicler and pioneer of firsthand English record-keeping.
 
 ---
 
-- **Website:** [defoe.ai](https://defoe.ai)
+- **Website:** [defoe.ai](https://defoe.ai) · **All guides & comparisons:** [defoe.ai/guides](https://defoe.ai/guides/)
+- **MCP memory server:** [defoe.ai/mcp-memory-server](https://defoe.ai/mcp-memory-server/) · **Research journal:** [defoe.ai/research](https://defoe.ai/research/)
 - **Security & Governance:** [defoe.ai/security](https://defoe.ai/security/) · [`security.txt`](https://defoe.ai/.well-known/security.txt)
 - **Privacy:** [defoe.ai/privacy](https://defoe.ai/privacy/)
 - **Contact:** [hello@defoe.ai](mailto:hello@defoe.ai) · **Security:** [security@defoe.ai](mailto:security@defoe.ai)
