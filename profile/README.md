@@ -10,12 +10,16 @@
 
 <br />
 
-[Defoe](https://defoe.ai) builds verbatim personal and institutional AI memory infrastructure — connecting cleanly to the AI assistants you already use without surrendering ownership or confidentiality.
+**[Defoe](https://defoe.ai) is one private memory shared by the AI assistants you already use.** Save something in one, and look it up in another.
 
-- **Defoe Personal *(invitation pilot)*** — Private hosted memory connected to Claude, ChatGPT, and coding tools (Claude Code, Cursor / Grok Build, Codex) over a remote Model Context Protocol (MCP) connector, alongside invitation-only Android testing, with dated provenance and explicit save, pause, export, and undo controls.
-- **Defoe for Teams *(pre-GA · sample-data pilots)*** — Customer-hosted team memory for high-trust organisations, consultancies, research groups, and regulated firms (including UK law firms), with deterministic scope separation models machine-checked in Lean 4 (`0 sorry`, core Lean only) and verbatim primary-source provenance.
+- **An old chat can't undo your correction.** An edit from an out-of-date copy is refused, and nothing is written. An edit that drops a line without saying so is refused too.
+- **The search is our own.** Defoe finds notes by meaning with our own model, on a server we run. No outside AI company ranks your results.
+- **The design is checked by machine.** 3,714 theorems about the memory engine's design are checked by the Lean proof checker. They cover the design, not every line, and we test the running engine against it.
+- **Works with** Claude, Claude Code, Codex, Cursor (now called Grok Build), VS Code and Antigravity. ChatGPT depends on your plan.
 
-Named for Daniel Defoe (1660–1731), City of London chronicler and pioneer of firsthand English record-keeping.
+**Connect it:** [the plugin for Claude Code, Codex, Antigravity and Gemini CLI](https://github.com/defoe-ai/defoe), or add `https://memory.defoe.ai/mcp` to any of the apps above. Free while Defoe is in its pilot, no card, for people aged 18 or over. [Start free](https://defoe.ai/join/)
+
+Named for the English writer Daniel Defoe (c. 1660–1731), and otherwise unconnected with him.
 
 ---
 
