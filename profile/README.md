@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/banner-dark-1280x640.png" />
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/banner-light-1280x640.png" />
-      <img src="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/banner-light-1280x640.png" alt="Defoe — A little less starting over." width="100%" />
+      <img src="https://raw.githubusercontent.com/defoe-ai/.github/main/profile/assets/banner-light-1280x640.png" alt="Defoe. Let AI know you without handing it everything. One private memory for the assistants you already use." width="100%" />
     </picture>
   </a>
 </div>
